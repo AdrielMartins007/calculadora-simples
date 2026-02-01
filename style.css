@@ -1,0 +1,114 @@
+body {
+    background-color: rgb(65, 64, 64);
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    max-width: 350px;
+    background-color: rgb(132, 138, 138);
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+main h1 {
+    text-align: center;
+    font-size: 40px;
+    margin: 0px;
+}
+
+main .entrada {
+    margin-top: 10%;
+    text-align: center;
+}
+
+.entrada input {
+    padding: 18px;
+    width: 80%;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border: 0px;
+    text-align: center;
+    font-size: 20px;
+}
+
+main .botoes {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.botoes button {
+    margin-top: 50px;
+    text-align: center;
+    padding: 10px;
+    width: 20vw;
+    border-radius: 20px;
+    border: 0px;
+    background-color: rgb(195, 190, 190);
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: white;
+}
+
+button:active {
+    background-color: rgb(188, 188, 188);
+}
+
+#btn-limpar input {
+    padding: 10px;
+    width: 28%;
+    border-radius: 20px;
+    border: 0px;
+    display: block;
+    margin: 20px auto;
+}
+
+#btn-limpar input:hover {
+    cursor: pointer;
+    background-color: rgb(206, 205, 205);
+}
+
+#btn-limpar input:active {
+    background-color: rgb(137, 188, 141);
+}
+
+main .resultado {
+    text-align: center;
+    margin: 50px auto;
+    font-size: 27px;
+    width: 40%;
+    height: 40px;
+    padding: 12px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.645);
+}
+
+#mostrarRes {
+    margin: 40px auto;
+    text-align: center;
+    background-color: white;
+    width: 50%;
+    height: 25px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}

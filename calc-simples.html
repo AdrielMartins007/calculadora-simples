@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculdora simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>MINI CALCULADORA</h1>
+
+        <form>
+            <div class="entrada">
+                <input type="Number" placeholder="Primeiro numero" id="nu1" required><br>
+                <input type="Number" placeholder="Segundo numero" id="nu2" required>
+            </div>
+        </form>
+
+        <div class="botoes">
+            <button onclick="somar()">Somar</button>
+            <button onclick="subtrair()">Subtrair</button>
+            <button onclick="multiplicar()">Multip</button>
+            <button onclick="dividir()">Dividir</button>
+        </div>
+
+        <div id="btn-limpar" onclick="recarregar()">
+            <input type="reset" value="Limpar">
+        </div>
+
+        <div id="mostrarRes">
+        </div>
+
+        <footer>
+            &copy; <a href="https://github.com/AdrielMartins007" target="_blank">Adriel Martins</a>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
